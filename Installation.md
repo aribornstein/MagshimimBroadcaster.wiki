@@ -1,0 +1,1 @@
+Install OpenCV to C:\ and add "C:\opencv\build" as an environment variable called "OPENCV_DIR"
